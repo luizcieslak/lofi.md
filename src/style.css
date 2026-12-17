@@ -67,6 +67,7 @@ body::-webkit-scrollbar {
 	background-position: center;
 	background-size: cover;
 	background-repeat: no-repeat;
+	opacity: 0.7;
 }
 
 /* Animated loop of the same illustration. It sits over the still and fades in
